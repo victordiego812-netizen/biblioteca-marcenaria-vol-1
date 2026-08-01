@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca da Marcenaria | Volume 1 por R$ 19,90</title>
+  <meta name="description" content="20 projetos completos de marcenaria com medidas, materiais, vistas explodidas e passo a passo ilustrado. Acesso imediato em PDF.">
+  <meta name="theme-color" content="#16392f">
+  <meta property="og:title" content="Biblioteca da Marcenaria | Volume 1">
+  <meta property="og:description" content="20 projetos completos e ilustrados por apenas R$ 19,90.">
+  <meta property="og:image" content="assets/images/hero-mockup.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TRV5QHQP8W"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-TRV5QHQP8W');
+  </script>
+
+  <!-- Meta Pixel -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2151654785649073');
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {
+      content_ids: ['biblioteca-marcenaria-volume-1'],
+      content_name: 'Biblioteca da Marcenaria - Volume 1',
+      content_type: 'product',
+      value: 19.90,
+      currency: 'BRL'
+    });
+  </script>
+  <!-- build: 2026-08-01-checkout-final-v2 -->
+</head>
+<body>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2151654785649073&ev=PageView&noscript=1" alt="">
+  </noscript>
+
+  <header class="header" id="header">
+    <div class="container nav">
+      <a class="brand" href="#inicio">
+        <span class="brand-icon">BM</span>
+        <span><b>Biblioteca da Marcenaria</b><small>Construindo conhecimento, projeto por projeto.</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projetos">Veja por dentro</a>
+        <a href="#conteudo">O que você recebe</a>
+        <a href="#oferta">Oferta</a>
+        <a class="nav-buy js-checkout" href="https://pay.kiwify.com.br/H9Mhu8I">Quero acessar</a>
+      </nav>
+      <button class="menu" id="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#projetos">Veja por dentro</a>
+      <a href="#conteudo">O que você recebe</a>
+      <a href="#oferta">Oferta</a>
+      <a class="js-checkout" href="https://pay.kiwify.com.br/H9Mhu8I">Quero acessar</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="grain"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="pill">Volume 1 expandido • 20 projetos completos</div>
+          <h1>Aprenda marcenaria na prática <span>sem adivinhar medidas</span>.</h1>
+          <p>Construa móveis de verdade com fotos, medidas precisas, lista de materiais, vistas explodidas e passo a passo ilustrado.</p>
+          <div class="hero-bullets">
+            <span>✓ Do iniciante ao avançado</span>
+            <span>✓ Acesso imediato em PDF</span>
+            <span>✓ Garantia de 7 dias</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn primary js-checkout" href="https://pay.kiwify.com.br/H9Mhu8I">Quero começar por R$ 19,90 <b>→</b></a>
+            <a class="btn ghost" href="#projetos">Ver 3 projetos em destaque</a>
+          </div>
+          <div class="microproof"><strong>20</strong><span>projetos detalhados</span><i></i><strong>R$ 19,90</strong><span>pagamento único</span></div>
+        </div>
+        <div class="hero-media reveal delay">
+          <div class="image-frame"><img src="assets/images/hero-mockup.webp" alt="Mockup do Volume 1 da Biblioteca da Marcenaria"></div>
+          <div class="float-card"><b>Material técnico e visual</b><span>Medidas, cortes e montagem</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-strip" id="conteudo">
+      <div class="container value-grid">
+        <article><b>20</b><span>Projetos completos</span></article>
+        <article><b>📐</b><span>Medidas precisas</span></article>
+        <article><b>🧩</b><span>Vistas explodidas</span></article>
+        <article><b>📖</b><span>Passo a passo ilustrado</span></article>
+        <article><b>💰</b><span>Custo e venda estimados</span></article>
+      </div>
+    </section>
+
+    <section class="section intro">
+      <div class="container narrow center">
+        <span class="kicker">Muito além de fotos soltas</span>
+        <h2>Cada projeto mostra o caminho completo.</h2>
+        <p>Você entende o que comprar, quanto cortar, como montar e qual resultado esperar antes mesmo de encostar a serra na madeira.</p>
+      </div>
+      <div class="container feature-cards">
+        <article><span>01</span><h3>Materiais e ferramentas</h3><p>Prepare tudo antes de começar e evite compras no improviso.</p></article>
+        <article><span>02</span><h3>Medidas e cortes</h3><p>Reduza desperdícios com dimensões organizadas e fáceis de consultar.</p></article>
+        <article><span>03</span><h3>Montagem visual</h3><p>Entenda a posição das peças com vistas explodidas e sequência prática.</p></article>
+        <article><span>04</span><h3>Potencial de renda</h3><p>Veja estimativas de custo, preço médio de venda e lucro possível.</p></article>
+      </div>
+    </section>
+
+    <section class="section dark" id="projetos">
+      <div class="container section-head light">
+        <div><span class="kicker">Prova, não promessa</span><h2>Veja o nível de detalhe em 3 projetos.</h2></div>
+        <p>Selecionamos apenas três exemplos para mostrar a profundidade do material sem transformar a página em um catálogo.</p>
+      </div>
+      <div class="container project-grid">
+        <article class="project-card">
+          <div class="project-img"><img loading="lazy" src="assets/images/aparador.webp" alt="Projeto Aparador com portas de correr"><span>Intermediário</span></div>
+          <div><h3>Aparador com portas de correr</h3><ul><li>Materiais e ferramentas</li><li>Medidas completas</li><li>Vista explodida e montagem</li></ul><button data-image="assets/images/aparador.webp" data-project="Aparador com portas de correr">Ampliar projeto →</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-img"><img loading="lazy" src="assets/images/estante-escada.webp" alt="Projeto Estante escada"><span>Intermediário</span></div>
+          <div><h3>Estante escada decorativa</h3><ul><li>Lista de peças</li><li>Dimensões organizadas</li><li>Resultado final e aplicação</li></ul><button data-image="assets/images/estante-escada.webp" data-project="Estante escada decorativa">Ampliar projeto →</button></div>
+        </article>
+        <article class="project-card">
+          <div class="project-img"><img loading="lazy" src="assets/images/espelho.webp" alt="Projeto Espelho redondo com suporte"><span>Iniciante</span></div>
+          <div><h3>Espelho redondo com suporte</h3><ul><li>Projeto visual e direto</li><li>Medidas e sequência</li><li>Ideias reais de utilização</li></ul><button data-image="assets/images/espelho.webp" data-project="Espelho redondo com suporte">Ampliar projeto →</button></div>
+        </article>
+      </div>
+      <p class="container more-projects">Esses são apenas 3 exemplos. O Volume 1 inclui <strong>mais 17 projetos completos</strong> no mesmo padrão técnico.</p>
+    </section>
+
+    <section class="section audience">
+      <div class="container audience-grid">
+        <div><span class="kicker">Feito para colocar em prática</span><h2>Este material é para você que...</h2></div>
+        <div class="audience-list">
+          <article><b>01</b><span>Está começando e quer orientação clara.</span></article>
+          <article><b>02</b><span>Quer fabricar móveis para a própria casa.</span></article>
+          <article><b>03</b><span>Busca projetos para vender e gerar renda.</span></article>
+          <article><b>04</b><span>Gosta de DIY, madeira e decoração.</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offer" id="oferta">
+      <div class="container offer-grid">
+        <div class="offer-image"><img loading="lazy" src="assets/images/offer-mockup.webp" alt="Conteúdo do Volume 1 da Biblioteca da Marcenaria"></div>
+        <div class="offer-copy">
+          <span class="kicker">Sua porta de entrada na coleção</span>
+          <h2>Comece agora com o Volume 1.</h2>
+          <p>Um material técnico para consultar sempre que quiser construir, aprender ou criar peças para vender.</p>
+          <ul class="checklist">
+            <li>20 projetos completos e ilustrados</li>
+            <li>Lista de materiais e ferramentas</li>
+            <li>Medidas, cortes e vistas explodidas</li>
+            <li>Passo a passo de montagem</li>
+            <li>Estimativas de custo e venda</li>
+            <li>Arquivo digital em PDF</li>
+          </ul>
+          <div class="price"><small>Oferta de entrada</small><strong>R$ 19,90</strong><span>pagamento único</span></div>
+          <a class="btn primary wide js-checkout" href="https://pay.kiwify.com.br/H9Mhu8I" id="checkout">Quero meu Volume 1 agora <b>→</b></a>
+          <div class="safe">🔒 Compra segura • Acesso imediato • 7 dias de garantia</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section guarantee">
+      <div class="container guarantee-card"><div class="seal">7<br><small>DIAS</small></div><div><span class="kicker">Risco zero</span><h2>Explore o material por 7 dias.</h2><p>Se perceber que o conteúdo não é para você, solicite o reembolso dentro do prazo da garantia.</p></div></div>
+    </section>
+
+    <section class="section faq">
+      <div class="container narrow">
+        <div class="center"><span class="kicker">Perguntas frequentes</span><h2>Tire suas últimas dúvidas.</h2></div>
+        <div class="accordion">
+          <details><summary>O material é físico ou digital?</summary><p>É um arquivo digital em PDF. Após a confirmação do pagamento, o acesso é liberado conforme a configuração da plataforma de checkout.</p></details>
+          <details><summary>Serve para quem nunca trabalhou com marcenaria?</summary><p>Sim. Os projetos informam dificuldade, ferramentas, materiais, medidas e sequência de montagem de forma visual.</p></details>
+          <details><summary>Posso imprimir o caderno?</summary><p>Sim. Você pode consultar no celular, tablet ou computador e também imprimir para uso pessoal.</p></details>
+          <details><summary>Quais ferramentas preciso ter?</summary><p>Cada projeto informa as ferramentas necessárias. O volume reúne opções simples e outras mais avançadas.</p></details>
+          <details><summary>Como funciona a garantia?</summary><p>Você terá 7 dias para avaliar o material e solicitar o reembolso pela plataforma de pagamento, conforme as regras aplicáveis.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-grid"><div class="brand footer-brand"><span class="brand-icon">BM</span><span><b>Biblioteca da Marcenaria</b><small>Construindo conhecimento, projeto por projeto.</small></span></div><p>© 2026 Biblioteca da Marcenaria. Todos os direitos reservados.</p></div></footer>
+
+  <div class="modal" id="modal" aria-hidden="true"><button class="close" id="close" aria-label="Fechar">×</button><div class="modal-scroll"><img id="modalImage" alt="Projeto ampliado"></div></div>
+  <script>
+const CHECKOUT_URL = 'https://pay.kiwify.com.br/H9Mhu8I';
+const PRODUCT_VALUE = 19.90;
+const PRODUCT_ID = 'biblioteca-marcenaria-volume-1';
+const PRODUCT_NAME = 'Biblioteca da Marcenaria - Volume 1';
+
+const header = document.getElementById('header');
+const menu = document.getElementById('menu');
+const mobileNav = document.getElementById('mobileNav');
+const modal = document.getElementById('modal');
+const modalImage = document.getElementById('modalImage');
+const close = document.getElementById('close');
+
+window.addEventListener('scroll', () => header?.classList.toggle('scrolled', window.scrollY > 15), { passive: true });
+menu?.addEventListener('click', () => mobileNav?.classList.toggle('open'));
+mobileNav?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+document.querySelectorAll('[data-image]').forEach((el) => el.addEventListener('click', () => {
+  if (!modal || !modalImage) return;
+  modalImage.src = el.dataset.image || '';
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+
+  const projectName = el.dataset.project || 'Projeto em destaque';
+  if (typeof window.gtag === 'function') window.gtag('event', 'view_project_sample', { project_name: projectName });
+  if (typeof window.fbq === 'function') window.fbq('trackCustom', 'ViewProjectSample', { project_name: projectName });
+}));
+
+function closeModal() {
+  modal?.classList.remove('open');
+  modal?.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+close?.addEventListener('click', closeModal);
+modal?.addEventListener('click', (event) => { if (event.target === modal) closeModal(); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });
+
+function buildCheckoutUrl() {
+  const url = new URL(CHECKOUT_URL);
+  const params = new URLSearchParams(window.location.search);
+  params.forEach((value, key) => {
+    if (!url.searchParams.has(key)) url.searchParams.set(key, value);
+  });
+  return url.toString();
+}
+
+function trackCheckout() {
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', 'begin_checkout', {
+      currency: 'BRL',
+      value: PRODUCT_VALUE,
+      items: [{
+        item_id: PRODUCT_ID,
+        item_name: PRODUCT_NAME,
+        price: PRODUCT_VALUE,
+        quantity: 1
+      }]
+    });
+  }
+
+  if (typeof window.fbq === 'function') {
+    window.fbq('track', 'InitiateCheckout', {
+      content_ids: [PRODUCT_ID],
+      content_name: PRODUCT_NAME,
+      content_type: 'product',
+      value: PRODUCT_VALUE,
+      currency: 'BRL'
+    });
+  }
+}
+
+// Todos os CTAs de compra usam o checkout definitivo. O href continua funcionando
+// mesmo se JavaScript, GA4 ou Meta Pixel forem bloqueados pelo navegador.
+document.querySelectorAll('.js-checkout').forEach((link) => {
+  link.href = buildCheckoutUrl();
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    const destination = buildCheckoutUrl();
+    trackCheckout();
+    window.setTimeout(() => window.location.assign(destination), 300);
+  });
+});
+
+  </script>
+</body>
+</html>
